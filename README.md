@@ -10,7 +10,7 @@ Notes:
 <div align="center">
 
 <!-- ⚡ Animated Cyberpunk Header -->
-<img width="100%" src="./assets/header.svg" alt="Mochamad Rizal Fauzan — AI Engineer & Computer Vision Researcher" />
+<img width="100%" src="./assets/header.svg" alt="Mochamad Rizal Fauzan — Computer Vision & AIoT Researcher at NTUT" />
 
 <!-- ⌨️ Typing Intro -->
 <a href="https://github.com/rizalfanex">
@@ -27,6 +27,9 @@ Notes:
 <br /><br />
 
 <!-- 🔗 Socials -->
+<a href="https://rizalfanex.my.id/">
+  <img src="https://img.shields.io/badge/Website-rizalfanex.my.id-1E3A5F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+</a>
 <a href="https://www.linkedin.com/in/rizalfauzan2002/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
@@ -40,6 +43,11 @@ Notes:
   <img src="https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
 </a>
 
+<br /><br />
+
+**Mochamad Rizal Fauzan** is an Indonesian computer vision and AIoT researcher, an M.S. student and graduate research assistant in EECS at **National Taipei University of Technology (NTUT)**, Ubiquitous Computing Laboratory, advised by Prof. Yo-Ping Huang.<br />
+🏆 **First Place Best Paper Award, ICSSE 2026** · 📄 25 papers & preprints · 🌐 [rizalfanex.my.id](https://rizalfanex.my.id/) · 📚 [All publications](https://rizalfanex.my.id/publications/)
+
 </div>
 
 <img width="100%" src="./assets/divider.svg" alt="" />
@@ -49,8 +57,10 @@ Notes:
 ```typescript
 const rizal = {
   name: "Mochamad Rizal Fauzan",
-  role: ["AI Engineer", "Computer Vision Researcher", "Software Developer"],
-  location: "Indonesia 🇮🇩",
+  role: ["Computer Vision & AIoT Researcher", "Graduate Research Assistant", "AI Engineer"],
+  affiliation: "Ubiquitous Computing Laboratory, National Taipei University of Technology",
+  location: "Taipei, Taiwan 🇹🇼 · from Bandung, Indonesia 🇮🇩",
+  award: "First Place Best Paper Award, ICSSE 2026",
 
   focus: {
     research:    ["Lightweight Deep Learning", "Knowledge Distillation", "RGB-T Perception", "Person ReID"],
@@ -58,7 +68,7 @@ const rizal = {
   },
 
   mission: "Build intelligent systems that are accurate, efficient, explainable — and actually useful",
-  currentlyBuilding: "RAG-based expert assistants + lightweight vision models for the edge",
+  currentlyBuilding: "Edge-AI wildlife intrusion detection & deterrence on Jetson + offline RAG assistants",
   funFact: "I turn research papers into running systems before the coffee gets cold ☕",
 };
 ```
@@ -161,6 +171,32 @@ I work at the intersection of **deep learning, computer vision, embedded systems
 ## 🚀 Featured Projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+### 🐒 AIoT Wildlife Detection & Deterrence
+Real-time Formosan macaque detection with a virtual fence, adaptive sound and pan-tilt laser deterrence on NVIDIA Jetson, field-tested at Wuling Farm and Alishan. 94.2% mAP@0.5. **ICSSE 2026 First Place Best Paper.**
+
+`YOLO` `NVIDIA Jetson` `Edge AI` `AIoT` `Field Deployment`
+
+<a href="https://rizalfanex.my.id/#projects">
+  <img src="https://img.shields.io/badge/Read%20More-1E3A5F?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 💬 Offline RAG Assistant (Semiconductor Fab)
+Traditional Chinese engineering assistant with hybrid BM25 + vector search, cross-encoder reranking and local LLMs, fully offline. Hit@3 raised from 83.9% to 93.5%. Research collaboration with Weltall Technology.
+
+`FastAPI` `Qdrant` `RRF` `vLLM` `Docker`
+
+<a href="https://rizalfanex.my.id/#projects">
+  <img src="https://img.shields.io/badge/Read%20More-1E3A5F?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -315,7 +351,7 @@ A Telegram-first task copilot that turns messy chat messages into structured rem
 <div align="center">
 
 <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rizalfanex&theme=tokyonight" alt="GitHub Stats Summary" />
-<img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rizalfanex&theme=tokyonight&utcOffset=7" alt="Productive Time" />
+<img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rizalfanex&theme=tokyonight&utcOffset=8" alt="Productive Time" />
 
 </div>
 
@@ -356,6 +392,9 @@ I'm open to meaningful collaboration in **AI research, computer vision, embedded
 </a>
 <a href="https://www.linkedin.com/in/rizalfauzan2002/">
   <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://rizalfanex.my.id/">
+  <img src="https://img.shields.io/badge/Visit%20My%20Website-1E3A5F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
 </a>
 <a href="https://scholar.google.com/citations?user=wfTpQXgAAAAJ&hl">
   <img src="https://img.shields.io/badge/Read%20My%20Research-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
